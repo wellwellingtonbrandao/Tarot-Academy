@@ -1,0 +1,17 @@
+{
+  "name": "Tarot Academy",
+  "short_name": "Tarot Academy",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f4f1",
+  "theme_color": "#24232b",
+  "description": "Estude os 78 arcanos do Tarot Rider-Waite-Smith.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

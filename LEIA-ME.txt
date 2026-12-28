@@ -1,0 +1,41 @@
+# Tarot Academy — primeira versão PWA
+
+## O que inclui
+- Aplicação web responsiva para telemóvel e computador.
+- Preparação PWA: manifesto, ícone e service worker.
+- Biblioteca de 78 cartas com nomes em português e inglês e palavras-chave introdutórias.
+- Curso estruturado em 20 semanas, com primeira aula desenvolvida.
+- Laboratório de tiragem de três cartas.
+- Diário com armazenamento local no navegador.
+- Progresso do curso e exportação dos dados em JSON.
+
+## Limitações desta versão
+- O progresso e o diário ficam no armazenamento local do navegador/dispositivo. Não sincronizam automaticamente entre dispositivos.
+- O curso tem o programa de 20 semanas, mas apenas a primeira aula está desenvolvida em detalhe.
+- A biblioteca contém palavras-chave introdutórias, não imagens licenciadas das cartas nem comentários extensos.
+- Não gera certificado oficial nem APK nativo.
+- Para instalar como PWA, a aplicação tem de estar alojada num endereço HTTPS (localhost também funciona para desenvolvimento).
+
+## Publicar gratuitamente com GitHub Pages
+1. Crie ou entre numa conta em https://github.com
+2. Crie um repositório público chamado `tarot-academy`.
+3. Carregue todos os ficheiros desta pasta para a raiz do repositório (`index.html`, `app.js`, `data.js`, `styles.css`, `manifest.webmanifest`, `sw.js`, `icon.svg`).
+4. No repositório, abra **Settings → Pages**.
+5. Em **Build and deployment**, escolha **Deploy from a branch**.
+6. Escolha `main` e `/ (root)`, depois **Save**.
+7. Aguarde a publicação. O GitHub mostrará o endereço do site, normalmente `https://SEU-USUARIO.github.io/tarot-academy/`.
+
+## Instalar no Android
+1. Abra o endereço publicado no Chrome.
+2. Abra o menu de três pontos.
+3. Escolha **Instalar aplicação** ou **Adicionar ao ecrã inicial**.
+4. Confirme.
+
+## Instalar no computador
+- Chrome/Edge: abra o site e procure o ícone de instalação na barra de endereço ou menu → **Instalar Tarot Academy**.
+
+## Atualizar o aplicativo
+Edite os ficheiros no repositório e envie as alterações. Atualize o nome da cache em `sw.js` (por exemplo, `tarot-academy-v2`) sempre que fizer uma atualização importante.
+
+## Sincronização entre Android e computador
+Esta versão não sincroniza dados. Para isso, é necessário adicionar autenticação e uma base de dados remota (por exemplo, Supabase ou Firebase), configurar regras de segurança e alterar a lógica de gravação em `app.js`. Não coloque chaves privadas no código público.
